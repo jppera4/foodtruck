@@ -1,0 +1,15 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Ficheiros enviados pelos utilizadores
+/src/uploads/*
+!/src/uploads/.gitkeep
+
+# Editores e sistema operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
